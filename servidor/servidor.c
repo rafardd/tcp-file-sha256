@@ -157,7 +157,7 @@ int main(int argc, char *argv[]){
         return 1;
     }
 
-    printf("\nBytes recebidos pelo servidor: ");
+    printf("Bytes recebidos pelo servidor: ");
     printf("%zd\n\n",bytes_read);
 
     printf("Conteúdo recebido pelo servidor:\n\n");
