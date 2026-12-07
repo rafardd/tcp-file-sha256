@@ -1,0 +1,7 @@
+# Binários e objetos compilados
+programaCliente
+programaServidor
+*.o
+
+# Arquivo local de entrega acadêmica
+grupo.txt
